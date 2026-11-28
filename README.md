@@ -11,7 +11,7 @@
 
 🎬 [Drone video footage simulation](https://drive.google.com/file/d/18w3gA033f3Tnh-ph7lv73IPrMFcLwPmS/view?usp=drive_link)
 
-🎬 [Drone video footage simulation](/https://drive.google.com/file/d/18w3gA033f3Tnh-ph7lv73IPrMFcLwPmS/view?usp=drive_link)
+🎬 [Drone video footage simulation](https://drive.google.com/file/d/18w3gA033f3Tnh-ph7lv73IPrMFcLwPmS/view?usp=drive_link)
 
 ---
 
@@ -150,3 +150,4 @@ docker-compose up --build
 
 - **GitHub**: [https://github.com/harishvardhan27/IntelliSafe](https://github.com/harishvardhan27/IntelliSafe)
 - **Contributors**: [harishvardhan27](https://github.com/harishvardhan27), [Baalaa06](https://github.com/Baalaa06)
+- **License**: [MIT](LICENSE)
